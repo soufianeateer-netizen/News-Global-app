@@ -1,0 +1,5 @@
+{
+  "name": "Global News App",
+  "description": "A feature-rich news application built from a dynamic JSON configuration, featuring live updates via Gemini, categories, and a personal reading list.",
+  "requestFramePermissions": []
+}
